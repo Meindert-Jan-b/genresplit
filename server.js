@@ -8,7 +8,7 @@ const app = express();
 const PORT = process.env.PORT || 3000;
 const CLIENT_ID = process.env.SPOTIFY_CLIENT_ID;
 const CLIENT_SECRET = process.env.SPOTIFY_CLIENT_SECRET;
-const REDIRECT_URI = process.env.SPOTIFY_REDIRECT_URI || `http://localhost:${PORT}/auth/callback`;
+const REDIRECT_URI = (process.env.SPOTIFY_REDIRECT_URI || "https://genresplit.onrender.com/auth/callback").trim();
 const SCOPES = ["user-library-read", "playlist-modify-private", "playlist-modify-public"];
 
 app.set("trust proxy", 1);
