@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="nl"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#101410"><meta name="description" content="Maak automatisch Spotify-playlists van je gelikete nummers, gesorteerd op genre.">
+<link rel="manifest" href="/manifest.json"><link rel="icon" href="/icon.svg">
+<title>GenreSplit — Spotify</title><link rel="stylesheet" href="/style.css">
+</head><body>
+<div class="shell">
+<header><div class="brand"><div class="logo">♫</div><div><b>GenreSplit</b><small>Jouw likes. Jouw genres.</small></div></div><span class="pill" id="status">Niet gekoppeld</span></header>
+<main>
+<section class="hero"><div class="eyebrow">SPOTIFY PLAYLIST MAKER</div><h1>Je muziek.<br><em>Netjes gesorteerd.</em></h1><p>Verdeel je gelikete nummers in playlists op basis van genre. Jij bepaalt wanneer er gesynchroniseerd wordt.</p><button class="spotify" id="connect">◉ &nbsp; Koppel Spotify</button><div class="tiny">Je Spotify-account blijft van jou. Je playlists worden privé aangemaakt.</div></section>
+<section class="panel">
+<div class="section-head"><div><div class="eyebrow">STAP 1</div><h2>Haal je likes op</h2></div><span class="step">01</span></div>
+<p class="muted">De app leest je gelikete nummers pas op het moment dat je op de knop drukt.</p>
+<button class="primary" id="load" disabled>↻ &nbsp; Gelikete nummers ophalen</button>
+<div class="stats" id="stats"><div><strong>—</strong><small>Nummers</small></div><div><strong>—</strong><small>Genres</small></div><div><strong>Handmatig</strong><small>Synchronisatie</small></div></div>
+</section>
+<section class="panel" id="results" hidden>
+<div class="section-head"><div><div class="eyebrow">STAP 2</div><h2>Genre-overzicht</h2></div><span class="step">02</span></div>
+<p class="muted">Controleer de verdeling. Je kunt nummers naar een ander genre verplaatsen.</p>
+<div id="groups"></div>
+<button class="primary full" id="create" disabled>♫ &nbsp; Maak playlists in Spotify</button>
+<p class="tiny">Er worden nieuwe privéplaylists gemaakt. Bestaande playlists worden niet overschreven.</p>
+</section>
+<section class="panel" id="done" hidden><div class="eyebrow">KLAAR</div><h2>Je playlists zijn gemaakt</h2><div id="links"></div></section>
+<div class="notice" id="notice">Koppel je Spotify-account om te beginnen.</div>
+</main><footer>GenreSplit · Een onafhankelijke app voor je eigen Spotify-bibliotheek.</footer>
+</div><script src="/app.js"></script>
+</body></html>
